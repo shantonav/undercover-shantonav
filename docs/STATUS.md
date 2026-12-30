@@ -133,3 +133,13 @@ Individual checks are `npm run check:python`, `npm run check:ts` and `npm run e2
 The complete `npm run check` passed on December 25 in a separate workspace because the user's development server was running. No Vite lock was bypassed, thresholds changed or working claims processed. Implementation phases were committed with the hook enabled; nothing was pushed.
 
 All automated tests use stubs and make no real model calls. Synthetic arithmetic fixtures check the transmission and storage of representative policy calculations, including caps, add-ons, reimbursements and a once-only deductible. These checks do not establish live model decision accuracy. No evaluation answer keys were read, and no cloud resources, real payments or customer messages were created.
+
+## Codex version of Week 1 Day 5 Lab 1
+
+[labs/week1day5_lab1_CodexDSK.ipynb](../labs/week1day5_lab1_CodexDSK.ipynb) adapts the original Claude lab to the official Python `openai-codex==0.180.0` SDK. Select the repository's `.venv` kernel, run its installation cell, and use `codex login` with ChatGPT sign-in on this machine. It uses Codex account usage rather than an Anthropic key; the notebook forces ChatGPT authentication and does not load `.env`. Installation is local to the kernel environment, so repeat it after a sync if needed.
+
+The standalone lab creates a temporary claims desk outside the repository, configures a native claim-handler subagent, streams operational events, scores decision files and displays a handover. Its filesystem profile denies evaluation-file and root `.env` reads; labels remain in the notebook's scoring process. It does not change the product queue. The notebook explains inherited settings, shell tools, parent-only token reporting and the interruption timer's limitations. It includes synthetic offline scoring checks and leaves model execution to the student.
+
+Verification on December 30, 2026: notebook schema and all code cells validated; synthetic desk creation, agent TOML, typed event rendering, stubbed success/interruption paths, and scoring checks passed. The pinned real SDK accepted the generated configuration and created an empty thread without a model turn. No evaluation answers were read and no live claims were processed. A full live Codex run and its decision accuracy have not been tested.
+
+The full `npm run check` also passed in a temporary workspace: 104 Python tests (99.37% coverage), 21 component tests (98% statement coverage), and 17 Playwright journeys. The initial sandboxed run passed Python and TypeScript checks but could not bind the browser-test server port; the isolated rerun left the running development application untouched.
